@@ -20,7 +20,7 @@ class ViewController: UIViewController {
        }
 
        @objc func buttonTapped() {
-           print("Button clicked")
+           //print("Button clicked but not working proper")
        }
 
 
